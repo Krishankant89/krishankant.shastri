@@ -1,0 +1,69 @@
+/* ===== RESPONSIVE ===== */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  #hero { grid-template-columns: 1fr; }
+  .hero-right { border-left: none; border-top: var(--border-thick); }
+  .hero-left { padding: 60px 40px; }
+
+  .about-grid { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+
+  .hero-image-wrap { width: 260px; height: 320px; }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  :root {
+    --shadow: 4px 4px 0px #000;
+    --shadow-lg: 6px 6px 0px #000;
+  }
+
+  #navbar { padding: 0 20px; }
+  .nav-links { display: none; position: fixed; top: 64px; left: 0; right: 0; background: var(--yellow); border-bottom: var(--border-thick); padding: 16px 20px; flex-direction: column; gap: 4px; }
+  .nav-links.open { display: flex; }
+  .nav-links a { font-size: 0.9rem; padding: 10px 16px; border: 2px solid transparent; }
+  .hamburger { display: flex; }
+
+  #hero { padding-bottom: 0; }
+  .hero-left { padding: 48px 24px 40px; }
+  .hero-right { padding: 40px 24px 60px; }
+  .hero-name { font-size: 2.6rem; }
+  .hero-stats { gap: 12px; }
+
+  #about, #experience, #skills, #projects, #certifications, #achievements, #contact {
+    padding: 64px 24px;
+  }
+
+  .skills-categories,
+  .projects-grid,
+  .certs-grid,
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .exp-header { flex-direction: column; }
+  .exp-meta { align-items: flex-start; }
+  .exp-card { padding: 24px; }
+  .exp-card::before { display: none; }
+
+  .contact-form { padding: 24px; }
+
+  footer {
+    padding: 32px 24px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .section-title { font-size: 2rem; }
+
+  #back-to-top { bottom: 16px; right: 16px; }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+  .hero-actions { flex-direction: column; }
+  .neo-btn { width: 100%; justify-content: center; }
+  .hero-stats .stat-box { flex: 1; }
+}

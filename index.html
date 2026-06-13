@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Krishankant Shastri — AWS Cloud &amp; DevOps Engineer, Cybersecurity Specialist, B.Tech CSE student at JIET Jodhpur." />
+  <title>Krishankant Shastri — Cloud &amp; DevOps Engineer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <a href="#hero" class="nav-logo">KS.DEV</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li>
+        <a href="documents/Krishankant_Resume.pdf" class="neo-btn neo-btn-primary nav-cta" target="_blank" rel="noopener">
+          Resume ↗
+        </a>
+      </li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" aria-label="Hero introduction">
+    <div class="noise-bg"></div>
+
+    <div class="hero-left">
+      <div class="hero-eyebrow hero-animate hero-animate-1 mono">
+        B.Tech CSE · Cybersecurity · 2027
+      </div>
+
+      <h1 class="hero-name hero-animate hero-animate-2">
+        KRISHAN<br><span class="highlight">KANT</span><br>SHASTRI
+      </h1>
+
+      <p class="hero-role hero-animate hero-animate-3">
+        <span id="typed-role" class="cursor-blink">AWS Cloud &amp; DevOps Engineer</span>
+        <br /><br />
+        Building serverless architectures, CI/CD pipelines &amp; cloud-native solutions
+        that scale.
+      </p>
+
+      <div class="hero-actions hero-animate hero-animate-4">
+        <a href="#projects" class="neo-btn neo-btn-secondary">View Projects ↓</a>
+        <a href="#contact" class="neo-btn neo-btn-outline">Get In Touch →</a>
+        <a href="documents/Krishankant_Resume.pdf" class="neo-btn neo-btn-orange" target="_blank" rel="noopener">Resume ↗</a>
+      </div>
+
+      <div class="hero-stats hero-animate hero-animate-5">
+        <div class="stat-box wiggle-hover">
+          <span class="stat-num">6+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-box wiggle-hover">
+          <span class="stat-num">6</span>
+          <span class="stat-label">Certifications</span>
+        </div>
+        <!-- <div class="stat-box wiggle-hover">
+          <span class="stat-num">4</span>
+          <span class="stat-label">Hackathon Wins</span>
+        </div> -->
+        <div class="stat-box wiggle-hover">
+          <span class="stat-num">8.31</span>
+          <span class="stat-label">CGPA</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-image-wrap hero-animate hero-animate-3">
+        <div class="hero-image-bg"></div>
+        <img src="krishankant.jpg" alt="Krishankant Shastri" class="hero-img" />
+        <div class="hero-badge">
+          ☁️ ORACLE<br>CERTIFIED<br>MULTICLOUD ARCHITECT
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee-track" aria-hidden="true">
+    <div class="marquee-inner" id="marquee-inner">
+      <span class="marquee-item">AWS Lambda</span>
+      <span class="marquee-item">Docker &amp; Kubernetes</span>
+      <span class="marquee-item">Terraform</span>
+      <span class="marquee-item">CI/CD Pipelines</span>
+      <span class="marquee-item">DynamoDB</span>
+      <span class="marquee-item">Serverless Architecture</span>
+      <span class="marquee-item">GitHub Actions</span>
+      <span class="marquee-item">Cybersecurity</span>
+      <span class="marquee-item">CloudWatch</span>
+      <span class="marquee-item">Grafana</span>
+      <span class="marquee-item">Python &amp; Bash</span>
+      <span class="marquee-item">Infrastructure as Code</span>
+      <!-- Duplicate for seamless loop -->
+      <span class="marquee-item">AWS Lambda</span>
+      <span class="marquee-item">Docker &amp; Kubernetes</span>
+      <span class="marquee-item">Terraform</span>
+      <span class="marquee-item">CI/CD Pipelines</span>
+      <span class="marquee-item">DynamoDB</span>
+      <span class="marquee-item">Serverless Architecture</span>
+      <span class="marquee-item">GitHub Actions</span>
+      <span class="marquee-item">Cybersecurity</span>
+      <span class="marquee-item">CloudWatch</span>
+      <span class="marquee-item">Grafana</span>
+      <span class="marquee-item">Python &amp; Bash</span>
+      <span class="marquee-item">Infrastructure as Code</span>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" aria-label="About me">
+    <div class="container">
+      <div class="fade-up">
+        <span class="section-stamp">// WHO AM I</span>
+        <h2 class="section-title">About <span class="underline-yellow">Me</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="slide-left">
+          <div class="about-bio">
+            <p>
+              I'm <strong>Krishankant Shastri</strong>, a Computer Science Engineering student specializing in
+              <strong>Cybersecurity</strong> at JIET Jodhpur (graduating 2027). I build cloud-native solutions
+              on AWS — from serverless APIs to full CI/CD pipelines — and care deeply about
+              secure, scalable infrastructure.
+            </p>
+            <p>
+              During my internship at <strong>Regex Software</strong>, I trained on AWS core services and deployed
+              cloud-based solutions using serverless architecture. I enjoy turning complex infrastructure
+              problems into clean, automated solutions.
+            </p>
+            <p>
+              Outside of cloud work, I compete in hackathons — winning or placing in 4 of them — and
+              constantly push my skills across DevOps, ML, and cybersecurity domains.
+            </p>
+          </div>
+
+          <div style="margin-top:28px; display:flex; gap:12px; flex-wrap:wrap;">
+            <a href="https://www.linkedin.com/in/krishankant-shastri-9762b7348" class="neo-btn neo-btn-secondary" target="_blank" rel="noopener">
+              LinkedIn ↗
+            </a>
+            <a href="https://github.com/Krishankant89" class="neo-btn neo-btn-outline" target="_blank" rel="noopener">
+              GitHub ↗
+            </a>
+            <a href="https://www.hackerrank.com/profile/krishankantshas1" class="neo-btn" style="background:var(--cyan);border:var(--border-thick);box-shadow:var(--shadow-sm);" target="_blank" rel="noopener">
+              HackerRank ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="slide-right">
+          <div class="about-info-grid">
+            <div class="info-row">
+              <span class="info-label">Degree</span>
+              <span class="info-value">B.Tech CSE (Cybersecurity)</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">College</span>
+              <span class="info-value">JIET Jodhpur</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">CGPA</span>
+              <span class="info-value">8.31 / 10</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Batch</span>
+              <span class="info-value">2023 – 2027</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Location</span>
+              <span class="info-value">Jodhpur, Rajasthan, India</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Email</span>
+              <span class="info-value">krishankantshastri1@gmail.com</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Focus</span>
+              <span class="info-value">Cloud · DevOps · Cybersecurity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" aria-label="Technical skills">
+    <div class="skills-inner">
+      <div class="fade-up">
+        <span class="section-stamp">// WHAT I USE</span>
+        <h2 class="section-title">Technical <span style="text-decoration:underline;text-decoration-color:#FF3D00;text-underline-offset:6px;text-decoration-thickness:4px;">Skills</span></h2>
+      </div>
+
+      <div class="skills-categories stagger-children">
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">☁️</div>
+            <span class="skill-cat-title">Cloud Platforms</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">AWS Lambda</span>
+            <span class="skill-tag">API Gateway</span>
+            <span class="skill-tag">EC2</span>
+            <span class="skill-tag">S3</span>
+            <span class="skill-tag">DynamoDB</span>
+            <span class="skill-tag">IAM</span>
+            <span class="skill-tag">CloudFront</span>
+            <span class="skill-tag">CloudWatch</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">🏗️</div>
+            <span class="skill-cat-title">Infrastructure as Code</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Terraform</span>
+            <span class="skill-tag">CloudFormation</span>
+            <span class="skill-tag">Ansible</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">🔄</div>
+            <span class="skill-cat-title">CI/CD &amp; Automation</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Jenkins</span>
+            <span class="skill-tag">GitHub Actions</span>
+            <span class="skill-tag">GitLab CI/CD</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">🐳</div>
+            <span class="skill-cat-title">Containerization</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Kubernetes</span>
+            <span class="skill-tag">HPA</span>
+            <span class="skill-tag">Service Mesh</span>
+            <span class="skill-tag">Load Balancing</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">📊</div>
+            <span class="skill-cat-title">Monitoring &amp; Observability</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">CloudWatch</span>
+            <span class="skill-tag">Grafana</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">💻</div>
+            <span class="skill-cat-title">Programming &amp; OS</span>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Bash</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">RHEL</span>
+            <span class="skill-tag">Ubuntu</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience" aria-label="Work experience">
+    <div class="container">
+      <div class="fade-up">
+        <span class="section-stamp">// WHERE I'VE WORKED</span>
+        <h2 class="section-title">Experi<span class="underline-yellow">ence</span></h2>
+      </div>
+
+      <div class="exp-card fade-up">
+        <div class="exp-header">
+          <div>
+            <div class="exp-company">Regex Software</div>
+            <div class="exp-role">AWS Cloud Trainee Intern</div>
+          </div>
+          <div class="exp-meta">
+            <span class="exp-badge">☁️ AWS Cloud Domain</span>
+            <span class="exp-duration mono">3 Months &nbsp;|&nbsp; 2024</span>
+          </div>
+        </div>
+
+        <ul class="exp-bullets">
+          <li>Trained on AWS core services including EC2, S3, Lambda, API Gateway, DynamoDB, and IAM — building hands-on proficiency across the AWS ecosystem.</li>
+          <li>Built and deployed cloud-based solutions leveraging serverless architecture, managing AWS resources end-to-end.</li>
+          <li>Developed expertise with cloud infrastructure provisioning and security best practices including IAM least-privilege access control.</li>
+        </ul>
+
+        <div class="exp-tech-stack">
+          <span class="stack-tag">EC2</span>
+          <span class="stack-tag">S3</span>
+          <span class="stack-tag">Lambda</span>
+          <span class="stack-tag">API Gateway</span>
+          <span class="stack-tag">DynamoDB</span>
+          <span class="stack-tag">IAM</span>
+          <span class="stack-tag">Serverless</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" aria-label="Technical projects">
+    <div class="projects-inner">
+      <div class="fade-up">
+        <span class="section-stamp">// WHAT I'VE BUILT</span>
+        <h2 class="section-title">Pro<span class="underline-yellow">jects</span></h2>
+      </div>
+
+      <div class="projects-grid stagger-children">
+
+        <!-- CI/CD -->
+        <a class="project-card project-card-link" href="https://www.linkedin.com/posts/krishankant-shastri-9762b7348_built-and-deployed-a-cicd-pipeline-using-activity-7437195930589884416-O2Qn?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFblx6oBccbiPBDhjqjts8RN5i1RhFnplYY" target="_blank" rel="noopener" aria-label="Open CI/CD Python Application link">
+          <div class="project-img-wrap">
+            <img src="github.jpg" alt="CI/CD Python Application" />
+            <span class="project-year">2025</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">CI/CD Python Application</h3>
+            <p class="project-desc">Complete CI/CD pipeline with automated build, test, and deployment stages. Integrated unit testing, code linting, and Docker containerization — significantly reducing manual deployment effort.</p>
+            <div class="project-stack">
+              <span class="stack-tag">Jenkins</span>
+              <span class="stack-tag">GitHub Actions</span>
+              <span class="stack-tag">Docker</span>
+              <span class="stack-tag">Python</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Exoplanet -->
+        <a class="project-card project-card-link" href="https://exoplanetdash.streamlit.app/" target="_blank" rel="noopener" aria-label="Open AI Exoplanet Dashboard link">
+          <div class="project-img-wrap">
+            <img src="github.jpg" alt="AI Exoplanet Dashboard" />
+            <span class="project-year">2025</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">AI Exoplanet Dashboard</h3>
+            <p class="project-desc">Interactive AI-powered dashboard visualizing NASA exoplanet archives. ML models classify exoplanets and predict habitability likelihood — dynamic visualizations for stellar and planetary data exploration.</p>
+            <div class="project-stack">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">Machine Learning</span>
+              <span class="stack-tag">Data Viz</span>
+              <span class="stack-tag">NASA API</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- CRUD REST API -->
+        <a class="project-card project-card-link" href="https://www.linkedin.com/posts/krishankant-shastri-9762b7348_github-krishankant89crud-app-activity-7423800692340899840-B6el?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFblx6oBccbiPBDhjqjts8RN5i1RhFnplYY" target="_blank" rel="noopener" aria-label="Open CRUD REST API link">
+          <div class="project-img-wrap">
+            <img src="github.jpg" alt="CRUD REST API" />
+            <span class="project-year">2025</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">CRUD REST API</h3>
+            <p class="project-desc">Full CRUD REST API on AWS Lambda &amp; API Gateway with DynamoDB for scalable NoSQL storage. Secured with IAM roles, tested via Postman with structured collections.</p>
+            <div class="project-stack">
+              <span class="stack-tag">AWS Lambda</span>
+              <span class="stack-tag">API Gateway</span>
+              <span class="stack-tag">DynamoDB</span>
+              <span class="stack-tag">IAM</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- CloudFront + ALB -->
+        <a class="project-card project-card-link" href="https://tinyurl.com/4z6r6t3f" target="_blank" rel="noopener" aria-label="Open CloudFront and ALB Architecture link">
+          <div class="project-img-wrap">
+            <img src="github.jpg" alt="CloudFront + ALB Architecture" />
+            <span class="project-year">2025</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">CloudFront + ALB Architecture</h3>
+            <p class="project-desc">Highly available architecture with CloudFront CDN and ALB for traffic distribution. EC2 in private subnets, SSL termination, caching, and security group hardening.</p>
+            <div class="project-stack">
+              <span class="stack-tag">CloudFront</span>
+              <span class="stack-tag">ALB</span>
+              <span class="stack-tag">EC2</span>
+              <span class="stack-tag">VPC</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- AWS Free Tier -->
+        <a class="project-card project-card-link" href="https://tinyurl.com/5n8vk6zr" target="_blank" rel="noopener" aria-label="Open AWS Free Tier API Testing link">
+          <div class="project-img-wrap">
+            <img src="github.jpg" alt="AWS Free Tier API Testing" />
+            <span class="project-year">2025</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">AWS Free Tier API Testing</h3>
+            <p class="project-desc">Developed and tested AWS-hosted APIs within Free Tier limits using Postman. Validated request-response flows, error handling, and auth mechanisms with automated test cases.</p>
+            <div class="project-stack">
+              <span class="stack-tag">AWS</span>
+              <span class="stack-tag">Postman</span>
+              <span class="stack-tag">API Testing</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Serverless REST API -->
+        <a class="project-card project-card-link" href="https://tinyurl.com/37twbkk9" target="_blank" rel="noopener" aria-label="Open Serverless REST API link">
+          <div class="project-img-wrap">
+            <img src="github.jpg" alt="Serverless REST API" />
+            <span class="project-year">2024</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Serverless REST API</h3>
+            <p class="project-desc">Production-ready serverless API with sub-200ms latency for high-volume requests. IAM least-privilege access, custom CloudWatch dashboards, and efficient auto-scaling configurations.</p>
+            <div class="project-stack">
+              <span class="stack-tag">Lambda</span>
+              <span class="stack-tag">DynamoDB</span>
+              <span class="stack-tag">CloudWatch</span>
+              <span class="stack-tag">IAM</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS ===== -->
+  <section id="certifications" aria-label="Certifications">
+    <div class="certs-inner">
+      <div class="fade-up">
+        <span class="section-stamp">// CREDENTIALS</span>
+        <h2 class="section-title">Certifi<span class="underline-yellow">cations</span></h2>
+      </div>
+
+      <div class="certs-grid stagger-children">
+
+        <div class="cert-card">
+          <div class="cert-img-wrap">
+            <img src="certifications/oracle-foundations.jpg" alt="Oracle Certified Foundations Associate" />
+          </div>
+          <div class="cert-body">
+            <div class="cert-issuer">Oracle</div>
+            <div class="cert-name">Oracle Certified Foundations Associate</div>
+            <span class="cert-badge">✓ VERIFIED</span>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-img-wrap">
+            <img src="certifications/multicloud-architect.jpg" alt="Certified MultiCloud Architect" />
+          </div>
+          <div class="cert-body">
+            <div class="cert-issuer">Oracle</div>
+            <div class="cert-name">Certified MultiCloud Architect</div>
+            <span class="cert-badge">✓ VERIFIED</span>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-img-wrap">
+            <img src="certifications/generative-ai.jpg" alt="Fundamentals of Generative AI" />
+          </div>
+          <div class="cert-body">
+            <div class="cert-issuer">Microsoft</div>
+            <div class="cert-name">Fundamentals of Generative AI</div>
+            <span class="cert-badge">✓ VERIFIED</span>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-img-wrap">
+            <img src="certifications/osint.jpg" alt="OSINT" />
+          </div>
+          <div class="cert-body">
+            <div class="cert-issuer">Cybrary</div>
+            <div class="cert-name">OSINT (Open Source Intelligence)</div>
+            <span class="cert-badge">✓ VERIFIED</span>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-img-wrap">
+            <img src="certifications/sql-advanced.jpg" alt="SQL Advanced" />
+          </div>
+          <div class="cert-body">
+            <div class="cert-issuer">HackerRank</div>
+            <div class="cert-name">SQL (Advanced)</div>
+            <span class="cert-badge">✓ VERIFIED</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" aria-label="Contact">
+    <div class="contact-inner">
+      <div class="fade-up">
+        <span class="section-stamp">// LET'S TALK</span>
+        <h2 class="section-title">Get In <span class="underline-yellow">Touch</span></h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="slide-left">
+          <p class="contact-intro">
+            Open to internships, collaborations, and full-time cloud/DevOps roles.
+            Whether you want to build something together or just say hello — my inbox is open.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:krishankantshastri1@gmail.com" class="contact-link-row">
+              <span class="link-icon">✉️</span>
+              <span>krishankantshastri1@gmail.com</span>
+            </a>
+            <a href="https://www.linkedin.com/in/krishankant-shastri-9762b7348/" class="contact-link-row" target="_blank" rel="noopener">
+              <span class="link-icon">💼</span>
+              <span>LinkedIn Profile</span>
+            </a>
+            <a href="https://github.com/Krishankant89" class="contact-link-row" target="_blank" rel="noopener">
+              <span class="link-icon">🐙</span>
+              <span>GitHub Profile</span>
+            </a>
+            <a href="https://www.hackerrank.com/profile/krishankantshas1" class="contact-link-row" target="_blank" rel="noopener">
+              <span class="link-icon">⌨️</span>
+              <span>HackerRank Profile</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="slide-right">
+          <div class="contact-form">
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="contact-name">Your Name</label>
+                <input type="text" id="contact-name" class="form-input" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" class="form-input" placeholder="john@company.com" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contact-subject">Subject</label>
+                <input type="text" id="contact-subject" class="form-input" placeholder="Internship / Collaboration / Hello" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contact-message">Message</label>
+                <textarea id="contact-message" class="form-textarea" placeholder="Tell me what you have in mind..." required></textarea>
+              </div>
+              <button type="submit" class="neo-btn neo-btn-secondary" style="width:100%;justify-content:center;font-size:0.9rem;">
+                SEND MESSAGE →
+              </button>
+              <div id="form-status" style="display:none;"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-logo">KS.DEV</div>
+    <span class="footer-copy">© 2025 Krishankant Shastri. Built with Neobrutalism.</span>
+    <div class="footer-socials">
+      <a href="https://github.com/Krishankant89" class="footer-social-btn" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+      <a href="https://www.linkedin.com/in/krishankant-shastri-9762b7348/" class="footer-social-btn" target="_blank" rel="noopener" aria-label="LinkedIn">LI</a>
+      <a href="mailto:krishankantshastri1@gmail.com" class="footer-social-btn" aria-label="Email">@</a>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/contact.js"></script>
+
+</body>
+</html>
